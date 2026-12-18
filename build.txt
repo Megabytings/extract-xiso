@@ -1,0 +1,2 @@
+#run this
+pyinstaller --onefile --windowed --name "ExtractXISO" extract_xiso.py

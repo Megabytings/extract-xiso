@@ -57,6 +57,16 @@ Extract XISO contents to a directory.
 ./extract-xiso ./halo-2.iso -d /home/games/halo-2/
 ```
 
+### Simple extraction GUI
+
+Run `python extract_xiso_gui.py` to open a basic extraction window (Python with
+Tkinter is required). Select an XISO or `.7z` archive, a new output folder, and
+the compiled `extract-xiso` executable. The output folder must not already exist.
+For `.7z` files, install 7-Zip and select its executable if it is not detected.
+The archive must contain exactly one ISO. The GUI temporarily unpacks the ISO
+beside the output folder, so allow space for both the ISO and the extracted
+game. The temporary ISO is removed when the operation finishes.
+
 ### Options
 
 `extract-xiso` has a few optional arguments that can be provided in different modes:
